@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|c:\\users\\admin\\source\\repos\\ecommerce_api\\ecommerce_api\\service\\concrete\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|solutionrelative:ecommerce_api\\service\\concrete\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|c:\\users\\admin\\source\\repos\\ecommerce_api\\ecommerce_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|solutionrelative:ecommerce_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|c:\\users\\admin\\source\\repos\\ecommerce_api\\ecommerce_api\\helper\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|solutionrelative:ecommerce_api\\helper\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|c:\\users\\admin\\source\\repos\\ecommerce_api\\ecommerce_api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|solutionrelative:ecommerce_api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|c:\\users\\admin\\source\\repos\\ecommerce_api\\ecommerce_api\\service\\abstract\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|solutionrelative:ecommerce_api\\service\\abstract\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|c:\\users\\admin\\source\\repos\\ecommerce_api\\ecommerce_api\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A7C85AF-8991-4365-9763-5384F2B3EBD1}|ECommerce_API\\ECommerce_API.csproj|solutionrelative:ecommerce_api\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Helper\\EmailSender.cs",
+              "RelativeDocumentMoniker": "ECommerce_API\\Helper\\EmailSender.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Helper\\EmailSender.cs",
+              "RelativeToolTip": "ECommerce_API\\Helper\\EmailSender.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T11:31:51.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "ECommerce_API\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "ECommerce_API\\Controllers\\OrderController.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAzwCsAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T11:03:15.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Service\\Concrete\\OrderService.cs",
+              "RelativeDocumentMoniker": "ECommerce_API\\Service\\Concrete\\OrderService.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Service\\Concrete\\OrderService.cs",
+              "RelativeToolTip": "ECommerce_API\\Service\\Concrete\\OrderService.cs",
+              "ViewState": "AQIAAGQAAAAAAAAAAAAkwHcAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T10:26:04.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Service\\Abstract\\IOrderService.cs",
+              "RelativeDocumentMoniker": "ECommerce_API\\Service\\Abstract\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Service\\Abstract\\IOrderService.cs",
+              "RelativeToolTip": "ECommerce_API\\Service\\Abstract\\IOrderService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T10:25:52.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "ECommerce_API\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Entities\\Order.cs",
+              "RelativeToolTip": "ECommerce_API\\Entities\\Order.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T10:17:17.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerce_API\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ECommerce_API\\ECommerce_API\\Program.cs",
+              "RelativeToolTip": "ECommerce_API\\Program.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T12:14:32.392Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
